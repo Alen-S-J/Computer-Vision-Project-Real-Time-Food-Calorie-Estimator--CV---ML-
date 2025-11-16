@@ -1,0 +1,140 @@
+.camera-capture {
+  position: relative;
+}
+
+.camera-capture h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.capture-area {
+  border: 2px dashed #000000;
+  border-radius: 8px;
+  padding: 2rem;
+  background-color: #ffffff;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+}
+
+.camera-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.camera-video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+}
+
+.upload-area {
+  text-align: center;
+  width: 100%;
+}
+
+.upload-area p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border: 1px solid #000000;
+  background-color: #ffffff;
+  color: #000000;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.capture-btn {
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+}
+
+.stop-btn {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.reset-btn {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.camera-btn,
+.upload-btn {
+  min-width: 150px;
+}
+
+.analyzing-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid #000000;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+

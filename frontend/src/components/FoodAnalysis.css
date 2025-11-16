@@ -1,0 +1,178 @@
+.food-analysis {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.food-analysis h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.summary-card {
+  border: 1px solid #000000;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #000000;
+}
+
+.summary-header h3 {
+  font-size: 1.2rem;
+}
+
+.calorie-count {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nutrition-breakdown {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.nutrition-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  border: 1px solid #000000;
+  border-radius: 4px;
+}
+
+.nutrition-item .label {
+  font-weight: 500;
+}
+
+.nutrition-item .value {
+  font-weight: bold;
+}
+
+.detections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.detections-list h3 {
+  font-size: 1.2rem;
+}
+
+.detection-card {
+  border: 1px solid #000000;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #ffffff;
+}
+
+.detection-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.detection-header h4 {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+
+.confidence {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.detection-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.nutrition-mini {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.save-meal-section {
+  border: 1px solid #000000;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: #ffffff;
+}
+
+.save-meal-section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.meal-type-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.meal-type-selector label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border: 1px solid #000000;
+  border-radius: 4px;
+}
+
+.meal-type-selector input[type="radio"] {
+  cursor: pointer;
+}
+
+.meal-type-selector input[type="radio"]:checked + span,
+.meal-type-selector label:has(input[type="radio"]:checked) {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.save-btn:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .nutrition-breakdown {
+    grid-template-columns: 1fr;
+  }
+
+  .meal-type-selector {
+    flex-direction: column;
+  }
+
+  .meal-type-selector label {
+    width: 100%;
+  }
+}
+

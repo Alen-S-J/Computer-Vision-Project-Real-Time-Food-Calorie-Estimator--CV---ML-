@@ -1,0 +1,74 @@
+.App {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.app-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid #000000;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.app-header p {
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.app-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #000000;
+  background-color: #ffffff;
+}
+
+.app-nav button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: 1px solid #000000;
+  background-color: #ffffff;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.app-nav button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.app-nav button.active {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.app-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.analyze-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .analyze-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .analyze-container > * {
+    flex: 1;
+  }
+}
+
